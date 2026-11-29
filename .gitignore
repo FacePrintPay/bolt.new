@@ -30,3 +30,4 @@ dist-ssr
 _worker.bundle
 .env.tokens
 *.secret
+.vercel
